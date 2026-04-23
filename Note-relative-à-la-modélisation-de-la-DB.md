@@ -1,7 +1,5 @@
 # Le modèle de l'application
 
-## Diagramme
-
 ## Entités
 
 - `User` représente un utilisateur qui a un compte. En pratique, à ce stade l'application, uniquement des profs
