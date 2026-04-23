@@ -15,4 +15,4 @@ On peut ensuite imaginer diverses évolutions (par exemple, afficher des statist
 - pas de javascript
 - [laravel-debugbar](https://github.com/fruitcake/laravel-debugbar) (vous pouvez aussi installer [Laradumps](https://laradumps.dev/) qui est très pratique)
 
-[Un exemple de flow](https://www.figma.com/make/MaTPcI2Wwjn5QJhfBacVc6/Web-application-with-login?t=BHCuK4yqSvj7fOCr-20&fullscreen=1&preview-route=%2Fcourses)
+[Un exemple de flow](https://www.figma.com/make/MaTPcI2Wwjn5QJhfBacVc6/Web-application-with-login?t=BHCuK4yqSvj7fOCr-20&fullscreen=1&preview-route=%2Fcourses) - attention, le prototype est réalisé comme si js était dispo, vous ne ferez pas ça ainsi mais bien avec des checkboxes
