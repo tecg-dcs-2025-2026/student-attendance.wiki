@@ -2,74 +2,7 @@
 
 ## Diagramme
 
-```mermaid
-classDiagram
-direction BT
-class attendance {
-   bigint unsigned student_id
-   bigint unsigned lesson_id
-   timestamp checked_at
-   timestamp created_at
-   timestamp updated_at
-   bigint unsigned id
-}
-class course_student {
-   bigint unsigned course_id
-   bigint unsigned student_id
-   timestamp created_at
-   timestamp updated_at
-   bigint unsigned id
-}
-class courses {
-   varchar(255) name
-   varchar(255) code
-   tinyint unsigned hours
-   bigint unsigned user_id
-   timestamp created_at
-   timestamp updated_at
-   bigint unsigned id
-}
-class lessons {
-   bigint unsigned course_id
-   timestamp starts_at
-   timestamp ends_at
-   timestamp created_at
-   timestamp updated_at
-   bigint unsigned id
-}
-class students {
-   varchar(255) first_name
-   varchar(255) last_name
-   varchar(255) email
-   varchar(255) matricule
-   date birth_date
-   varchar(255) profile_photo
-   timestamp created_at
-   timestamp updated_at
-   timestamp deleted_at
-   bigint unsigned id
-}
-class users {
-   varchar(255) name
-   varchar(255) email
-   timestamp email_verified_at
-   varchar(255) password
-   text two_factor_secret
-   text two_factor_recovery_codes
-   timestamp two_factor_confirmed_at
-   varchar(100) remember_token
-   timestamp created_at
-   timestamp updated_at
-   bigint unsigned id
-}
-
-attendance  -->  lessons : lesson_id:id
-attendance  -->  students : student_id:id
-course_student  -->  courses : course_id:id
-course_student  -->  students : student_id:id
-courses  -->  users : user_id:id
-lessons  -->  courses : course_id:id
-```
+![diagramme de la db](attendance.png)
 
 ## Limite du modèle et précaution applicative
 
