@@ -2,7 +2,7 @@
 
 ## Diagramme
 
-<img width="1197" height="1368" alt="att" src="https://github.com/user-attachments/assets/4637c37a-4628-46b0-8345-5459ff71c74b" />
+<img alt="att" src="https://github.com/user-attachments/assets/4637c37a-4628-46b0-8345-5459ff71c74b" />
 
 ## Limite du modèle et précaution applicative
 
