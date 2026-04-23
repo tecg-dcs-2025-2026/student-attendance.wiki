@@ -1,8 +1,9 @@
 # Modélisation de la base de données
 
 ## Diagramme
+<img width="1148" height="1051" alt="Capture d’écran 2026-04-23 à 11 54 26" src="https://github.com/user-attachments/assets/333057fe-5e21-4390-ba72-be9350b63a30" />
 
-<img alt="att" src="https://github.com/user-attachments/assets/4637c37a-4628-46b0-8345-5459ff71c74b" />
+
 
 ## Limite du modèle et précaution applicative
 
