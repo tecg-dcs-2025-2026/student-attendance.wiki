@@ -1,6 +1,6 @@
 # Le modèle de l'application
 
-<img width="993" height="852" alt="Capture d’écran 2026-05-27 à 21 09 36" src="https://github.com/user-attachments/assets/56cc3f08-d96f-403f-854b-bd0532d21235" />
+<img alt="Capture d’écran 2026-05-27 à 21 09 36" src="https://github.com/user-attachments/assets/56cc3f08-d96f-403f-854b-bd0532d21235" />
 
 ## Entités
 
