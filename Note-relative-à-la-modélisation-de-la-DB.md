@@ -1,6 +1,6 @@
 # Le modèle de l'application
 
-<img width="2910" height="1732" alt="attendances" src="https://github.com/user-attachments/assets/d3e3fce2-c378-4ab2-a432-0de9549e2095" />
+<img alt="attendances" src="https://github.com/user-attachments/assets/d3e3fce2-c378-4ab2-a432-0de9549e2095" />
 
 
 ## Entités
