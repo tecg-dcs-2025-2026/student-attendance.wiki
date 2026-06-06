@@ -1,6 +1,7 @@
 # Le modèle de l'application
 
-<img alt="Capture d’écran 2026-05-27 à 21 09 36" src="https://github.com/user-attachments/assets/56cc3f08-d96f-403f-854b-bd0532d21235" />
+<img width="2910" height="1732" alt="attendances" src="https://github.com/user-attachments/assets/d3e3fce2-c378-4ab2-a432-0de9549e2095" />
+
 
 ## Entités
 
